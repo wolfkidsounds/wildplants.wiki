@@ -1,0 +1,1 @@
+| Climate Zone | Temperature | Downfall |
