@@ -1,5 +1,3 @@
-#Wildplants WIKI
-
 **Crop Generation**
 
 - [Minecraft](https://github.com/wolfkidsounds/wildplants/wiki/Minecraft)
