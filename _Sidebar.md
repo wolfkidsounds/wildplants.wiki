@@ -1,14 +1,14 @@
 **Pages**
 
-Home
+[Home](https://github.com/wolfkidsounds/wildplants/wiki)
 
 ***
 
 Crop Generation
-- Minecraft
+- [Minecraft](https://github.com/wolfkidsounds/wildplants/wiki)
 
 Compat
-- Immersive Engineering
-- Enhanced Farming
-- Pams Harvestcraft 2
-- The Veggie Way
+- [Immersive Engineering](https://github.com/wolfkidsounds/wildplants/wiki)
+- [The Veggie Way](https://github.com/wolfkidsounds/wildplants/wiki)
+- [Pams Harvestcraft 2](https://github.com/wolfkidsounds/wildplants/wiki)
+- [Enhanced Farming](https://github.com/wolfkidsounds/wildplants/wiki)
