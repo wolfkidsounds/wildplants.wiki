@@ -2,8 +2,8 @@
 
 **Crop Generation**
 
-* Minecraft
-* Immersive Engineering
-* Enhanced Farming
-* The Veggie Way
-* Pams Harvestcraft 2
+* [Minecraft](https://github.com/wolfkidsounds/wildplants/wiki)
+* [Immersive Engineering]
+* [Enhanced Farming]
+* [The Veggie Way]
+* [Pams Harvestcraft 2]
