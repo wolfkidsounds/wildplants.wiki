@@ -1,4 +1,5 @@
 * [Home](https://github.com/wolfkidsounds/wildplants/wiki)
+* [Climate Zones](https://github.com/wolfkidsounds/wildplants/wiki/Climate-Zones)
 
 ---
 
