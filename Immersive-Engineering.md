@@ -1,1 +1,3 @@
-more info soon...
+| Plant | Climate Zone | BlockTags |
+|----------|----------|----------|
+| Hemp| Temperate | DIRT |
