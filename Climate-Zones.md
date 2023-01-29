@@ -6,7 +6,7 @@
 | Temperate Warm | >= 0.7 | <= 0.9 | >= 0.3 | <= 0.9 |
 | Tropical | >= 0.8 | <= 1.0 | >= 0.8 | <= 1.0 |
 | Arid | >= 0.9 | <= 1.5 | <= 0.1 |
-| Sandy| BiomeTags: DESERT, BEACH| / | / | / |
+| Sandy| BiomeTags: DESERT, BEACH|
 
 
 ---
