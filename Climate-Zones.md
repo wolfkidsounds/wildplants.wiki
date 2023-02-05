@@ -14,5 +14,7 @@ Mushroom: BiomeTags (MUSHROOM)
 ---
 
 These are the minecraft temperature and downfall values.
+
 Temperature: 0.0 = Cold | 1.0 = Hot
+
 Downfall: 0.0 = No Downfall | 1.0 Constant Downfall
