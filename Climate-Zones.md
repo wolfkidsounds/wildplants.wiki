@@ -7,6 +7,7 @@
 | Arid | >= 1.0 |  | <= 0.1 | |
 
 Sandy: BiomeTags (DESERT, BEACH)
+
 Mushroom: BiomeTags (MUSHROOM)
 
 
