@@ -1,6 +1,6 @@
 **Crop Generation**
 
-[Climate Zones]()
+[Climate Zones](https://github.com/wolfkidsounds/wildplants/wiki/CLimate-Zones)
 
 - [Minecraft](https://github.com/wolfkidsounds/wildplants/wiki/Minecraft)
 - [Immersive Engineering](https://github.com/wolfkidsounds/wildplants/wiki/Immersive-Engineering)
